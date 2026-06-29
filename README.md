@@ -4,6 +4,8 @@
 
 <br/>
 
+LIVE demo URL : https://studyflow-frontend-2scb.onrender.com/
+
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=24&pause=1000&color=E61C1C&center=true&vCenter=true&width=700&lines=Notes+%C2%B7+Tasks+%C2%B7+AI+Assistant+%C2%B7+Study+Groups;Works+in+English+%C2%B7+Espa%C3%B1ol+%C2%B7+Fran%C3%A7ais+%C2%B7+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9;Bring+Your+Own+AI+Key+%E2%80%94+Gemini+%2F+GPT+%2F+Claude;Built+by+Anas+Tahir+%F0%9F%9A%80)](https://github.com/anas-tahi/studyFlow)
 
 <br/>
