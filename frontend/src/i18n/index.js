@@ -1,0 +1,127 @@
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+
+const resources = {
+  en: {
+    translation: {
+      appName: 'StudyFlow',
+      tagline: 'Your smart study companion',
+      login: 'Login', signup: 'Sign Up', logout: 'Logout',
+      email: 'Email', password: 'Password', name: 'Full Name',
+      dashboard: 'Dashboard', notes: 'Notes', tasks: 'Tasks',
+      aiAssistant: 'AI Assistant', groups: 'Study Groups', settings: 'Settings',
+      newNote: 'New Note', newTask: 'New Task', createGroup: 'Create Group',
+      title: 'Title', content: 'Content', subject: 'Subject',
+      priority: 'Priority', dueDate: 'Due Date', status: 'Status',
+      todo: 'To Do', inProgress: 'In Progress', done: 'Done',
+      low: 'Low', normal: 'Normal', urgent: 'Urgent',
+      save: 'Save', cancel: 'Cancel', delete: 'Delete', edit: 'Edit',
+      search: 'Search...', pin: 'Pin', unpin: 'Unpin',
+      aiSetup: 'Setup AI Assistant', aiProvider: 'Choose AI Provider',
+      aiKey: 'API Key', aiKeyHint: 'Your API key is stored securely and never shared',
+      askAI: 'Ask AI anything...', send: 'Send',
+      generateFlashcards: 'Generate Flashcards', summarize: 'Summarize Note',
+      joinGroup: 'Join Group', inviteCode: 'Invite Code',
+      typeMessage: 'Type a message...', members: 'Members',
+      upcoming: 'Upcoming', overdue: 'Overdue', completed: 'Completed',
+      goodMorning: 'Good morning', goodAfternoon: 'Good afternoon', goodEvening: 'Good evening',
+      tasksToday: 'tasks due today', notesTotal: 'total notes',
+      language: 'Language', university: 'University',
+      welcome: 'Welcome to StudyFlow', welcomeSub: 'Organize your studies, boost your grades',
+      getStarted: 'Get Started Free', learnMore: 'Learn More',
+    }
+  },
+  es: {
+    translation: {
+      appName: 'StudyFlow', tagline: 'Tu compañero de estudio inteligente',
+      login: 'Entrar', signup: 'Registrarse', logout: 'Salir',
+      email: 'Correo', password: 'Contraseña', name: 'Nombre completo',
+      dashboard: 'Inicio', notes: 'Notas', tasks: 'Tareas',
+      aiAssistant: 'Asistente IA', groups: 'Grupos de estudio', settings: 'Ajustes',
+      newNote: 'Nueva nota', newTask: 'Nueva tarea', createGroup: 'Crear grupo',
+      title: 'Título', content: 'Contenido', subject: 'Asignatura',
+      priority: 'Prioridad', dueDate: 'Fecha límite', status: 'Estado',
+      todo: 'Por hacer', inProgress: 'En progreso', done: 'Hecho',
+      low: 'Baja', normal: 'Normal', urgent: 'Urgente',
+      save: 'Guardar', cancel: 'Cancelar', delete: 'Eliminar', edit: 'Editar',
+      search: 'Buscar...', pin: 'Fijar', unpin: 'Desfijar',
+      aiSetup: 'Configurar IA', aiProvider: 'Elige proveedor IA',
+      aiKey: 'Clave API', aiKeyHint: 'Tu clave se guarda de forma segura',
+      askAI: 'Pregunta a la IA...', send: 'Enviar',
+      generateFlashcards: 'Generar tarjetas', summarize: 'Resumir nota',
+      joinGroup: 'Unirse al grupo', inviteCode: 'Código de invitación',
+      typeMessage: 'Escribe un mensaje...', members: 'Miembros',
+      upcoming: 'Próximas', overdue: 'Vencidas', completed: 'Completadas',
+      goodMorning: 'Buenos días', goodAfternoon: 'Buenas tardes', goodEvening: 'Buenas noches',
+      tasksToday: 'tareas para hoy', notesTotal: 'notas en total',
+      language: 'Idioma', university: 'Universidad',
+      welcome: 'Bienvenido a StudyFlow', welcomeSub: 'Organiza tus estudios, mejora tus notas',
+      getStarted: 'Empezar gratis', learnMore: 'Saber más',
+    }
+  },
+  fr: {
+    translation: {
+      appName: 'StudyFlow', tagline: 'Votre compagnon d\'étude intelligent',
+      login: 'Connexion', signup: 'S\'inscrire', logout: 'Déconnexion',
+      email: 'Email', password: 'Mot de passe', name: 'Nom complet',
+      dashboard: 'Tableau de bord', notes: 'Notes', tasks: 'Tâches',
+      aiAssistant: 'Assistant IA', groups: 'Groupes d\'étude', settings: 'Paramètres',
+      newNote: 'Nouvelle note', newTask: 'Nouvelle tâche', createGroup: 'Créer un groupe',
+      title: 'Titre', content: 'Contenu', subject: 'Matière',
+      priority: 'Priorité', dueDate: 'Date limite', status: 'Statut',
+      todo: 'À faire', inProgress: 'En cours', done: 'Terminé',
+      low: 'Faible', normal: 'Normal', urgent: 'Urgent',
+      save: 'Enregistrer', cancel: 'Annuler', delete: 'Supprimer', edit: 'Modifier',
+      search: 'Rechercher...', pin: 'Épingler', unpin: 'Désépingler',
+      aiSetup: 'Configurer l\'IA', aiProvider: 'Choisir le fournisseur IA',
+      aiKey: 'Clé API', aiKeyHint: 'Votre clé est stockée en sécurité',
+      askAI: 'Demandez à l\'IA...', send: 'Envoyer',
+      generateFlashcards: 'Générer des fiches', summarize: 'Résumer la note',
+      joinGroup: 'Rejoindre le groupe', inviteCode: 'Code d\'invitation',
+      typeMessage: 'Tapez un message...', members: 'Membres',
+      upcoming: 'À venir', overdue: 'En retard', completed: 'Terminées',
+      goodMorning: 'Bonjour', goodAfternoon: 'Bon après-midi', goodEvening: 'Bonsoir',
+      tasksToday: 'tâches aujourd\'hui', notesTotal: 'notes au total',
+      language: 'Langue', university: 'Université',
+      welcome: 'Bienvenue sur StudyFlow', welcomeSub: 'Organisez vos études, améliorez vos notes',
+      getStarted: 'Commencer gratuitement', learnMore: 'En savoir plus',
+    }
+  },
+  ar: {
+    translation: {
+      appName: 'ستادي فلو', tagline: 'رفيقك الذكي للدراسة',
+      login: 'تسجيل الدخول', signup: 'إنشاء حساب', logout: 'خروج',
+      email: 'البريد الإلكتروني', password: 'كلمة المرور', name: 'الاسم الكامل',
+      dashboard: 'الرئيسية', notes: 'الملاحظات', tasks: 'المهام',
+      aiAssistant: 'مساعد الذكاء الاصطناعي', groups: 'مجموعات الدراسة', settings: 'الإعدادات',
+      newNote: 'ملاحظة جديدة', newTask: 'مهمة جديدة', createGroup: 'إنشاء مجموعة',
+      title: 'العنوان', content: 'المحتوى', subject: 'المادة',
+      priority: 'الأولوية', dueDate: 'تاريخ التسليم', status: 'الحالة',
+      todo: 'للتنفيذ', inProgress: 'قيد التنفيذ', done: 'منتهي',
+      low: 'منخفضة', normal: 'عادية', urgent: 'عاجل',
+      save: 'حفظ', cancel: 'إلغاء', delete: 'حذف', edit: 'تعديل',
+      search: 'بحث...', pin: 'تثبيت', unpin: 'إلغاء التثبيت',
+      aiSetup: 'إعداد الذكاء الاصطناعي', aiProvider: 'اختر مزود الذكاء الاصطناعي',
+      aiKey: 'مفتاح API', aiKeyHint: 'مفتاحك محفوظ بأمان',
+      askAI: 'اسأل الذكاء الاصطناعي...', send: 'إرسال',
+      generateFlashcards: 'إنشاء بطاقات', summarize: 'تلخيص الملاحظة',
+      joinGroup: 'الانضمام للمجموعة', inviteCode: 'رمز الدعوة',
+      typeMessage: 'اكتب رسالة...', members: 'الأعضاء',
+      upcoming: 'القادمة', overdue: 'متأخرة', completed: 'مكتملة',
+      goodMorning: 'صباح الخير', goodAfternoon: 'مساء الخير', goodEvening: 'مساء النور',
+      tasksToday: 'مهام اليوم', notesTotal: 'ملاحظات',
+      language: 'اللغة', university: 'الجامعة',
+      welcome: 'مرحباً بك في ستادي فلو', welcomeSub: 'نظّم دراستك، حسّن نتائجك',
+      getStarted: 'ابدأ مجاناً', learnMore: 'اعرف أكثر',
+    }
+  }
+};
+
+i18n.use(initReactI18next).init({
+  resources,
+  lng: localStorage.getItem('sf_lang') || 'en',
+  fallbackLng: 'en',
+  interpolation: { escapeValue: false }
+});
+
+export default i18n;
